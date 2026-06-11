@@ -1,0 +1,19 @@
+name: legal-clauses-r16
+notes: >
+  Configuration de référence : rank 16, alpha 32 (2x rank), QLoRA 4-bit pour GPU
+  grand public. Cibler q_proj/v_proj en baseline avant d'élargir.
+dataset_path: data/raw_examples.jsonl
+lora:
+  rank: 16
+  alpha: 32
+  dropout: 0.05
+  target_modules: [q_proj, v_proj]
+train:
+  base_model: meta-llama/Meta-Llama-3-8B-Instruct
+  learning_rate: 2.0e-4
+  epochs: 3
+  batch_size: 4
+  gradient_accumulation: 4
+  use_qlora: true
+  early_stopping_patience: 2
+  seed: 42

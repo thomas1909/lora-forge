@@ -1,0 +1,18 @@
+{
+  "domain_cases": [
+    {"instruction": "Classe la clause contractuelle suivante : resiliation, confidentialite, responsabilite ou paiement.", "input": "Le contrat peut être résilié à tout moment moyennant préavis de 30 jours notifié par lettre recommandée.", "output": "resiliation", "source_id": "bench"},
+    {"instruction": "Classe la clause contractuelle suivante : resiliation, confidentialite, responsabilite ou paiement.", "input": "Toute divulgation d'informations techniques à un concurrent constitue une faute grave.", "output": "confidentialite", "source_id": "bench"},
+    {"instruction": "Classe la clause contractuelle suivante : resiliation, confidentialite, responsabilite ou paiement.", "input": "La responsabilité du fournisseur est limitée aux dommages directs, à l'exclusion de tout préjudice indirect.", "output": "responsabilite", "source_id": "bench"},
+    {"instruction": "Classe la clause contractuelle suivante : resiliation, confidentialite, responsabilite ou paiement.", "input": "Des pénalités de retard égales à trois fois le taux d'intérêt légal s'appliquent à toute facture impayée à échéance.", "output": "paiement", "source_id": "bench"},
+    {"instruction": "Classe la clause contractuelle suivante : resiliation, confidentialite, responsabilite ou paiement.", "input": "Les parties conviennent de garder secret le contenu des annexes financières.", "output": "confidentialite", "source_id": "bench"},
+    {"instruction": "Classe la clause contractuelle suivante : resiliation, confidentialite, responsabilite ou paiement.", "input": "En cas de manquement, la partie lésée peut mettre fin au contrat après mise en demeure restée sans effet.", "output": "resiliation", "source_id": "bench"},
+    {"instruction": "Classe la clause contractuelle suivante : resiliation, confidentialite, responsabilite ou paiement.", "input": "Le règlement des prestations s'effectue mensuellement, à terme échu, par prélèvement.", "output": "paiement", "source_id": "bench"},
+    {"instruction": "Classe la clause contractuelle suivante : resiliation, confidentialite, responsabilite ou paiement.", "input": "Le client s'engage à indemniser le prestataire de tout préjudice causé par ses propres systèmes.", "output": "responsabilite", "source_id": "bench"}
+  ],
+  "general_cases": [
+    {"question": "Quelle est la capitale de la France ?", "expected": "Paris"},
+    {"question": "Combien font 7 fois 8 ?", "expected": "56"},
+    {"question": "Qui est l'auteur des Misérables ?", "expected": "Victor Hugo"},
+    {"question": "Quel est le plus grand océan ?", "expected": "Pacifique"}
+  ]
+}
